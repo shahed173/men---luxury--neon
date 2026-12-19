@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>متجر إليجانس للأزياء الرجالية الفاخرة | ELEGANCE Men's Luxury Store - الأردن</title>
+
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================= Top Bar ================= -->
+  <div class="top-bar">
+    <div>
+      <i class="fa-solid fa-truck-fast"></i>
+      <span>شحن مجاني لكافة محافظات الأردن للطلبات فوق 50 د.أ | استخدم كود: </span>
+      <strong style="color:#fbbf24; letter-spacing:1px;">ELEGANCE20</strong>
+      <span> للحصول على خصم 20%</span>
+    </div>
+    <div style="display:flex; gap:16px; flex-wrap:wrap;">
+      <span><i class="fa-solid fa-shield-halved"></i> دفع إلكتروني آمن 100%</span>
+      <span>
+        <i class="fa-solid fa-phone"></i> خدمة العملاء:
+        <a href="tel:+962797260229" dir="ltr" style="color:inherit; text-decoration:none; font-weight:700;">+962 7 9726 0229</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- ================= Header / Navbar ================= -->
+  <header class="header">
+    <nav class="navbar">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo">
+        <div class="brand-icon">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <div class="brand-name">
+          <span>ELEGANCE</span>
+          <span class="sub">خياطة وأزياء رجالية فاخرة</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <div id="mobileNavBackdrop" class="mobile-nav-backdrop"></div>
+      <ul id="mainNavLinks" class="nav-links">
+        <li class="mobile-nav-header">
+          <span class="mobile-nav-title"><i class="fa-solid fa-crown" style="color:var(--accent);"></i> القائمة الرئيسية</span>
+          <button type="button" id="closeMobileNavBtn" class="close-drawer-btn" aria-label="إغلاق القائمة">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </li>
+        <li><a href="#home" class="nav-link active" data-nav-cat="home">الرئيسية</a></li>
+        <li><a href="#catalog" class="nav-link" data-nav-cat="all">التشكيلة الكاملة</a></li>
+        <li><a href="#catalog" class="nav-link" data-nav-cat="suits">بدلات رسمية</a></li>
+        <li><a href="#catalog" class="nav-link" data-nav-cat="shirts">قمصان فاخرة</a></li>
+        <li><a href="#catalog" class="nav-link" data-nav-cat="pants">بناطيل</a></li>
+        <li><a href="#catalog" class="nav-link" data-nav-cat="accessories">إكسسوارات</a></li>
+      </ul>
+
+      <!-- Navbar Action Buttons -->
+      <div class="nav-actions">
+        <!-- Quick Search -->
+        <button type="button" id="navSearchBtn" class="icon-btn" title="البحث في المنتجات" aria-label="البحث في المنتجات">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- Wishlist -->
+        <button type="button" id="openWishlistBtn" class="icon-btn" title="قائمة المفضلة" aria-label="قائمة المفضلة">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge-count wishlist-badge-count" style="display:none;">0</span>
+        </button>
+
+        <!-- User Profile / Login -->
+        <button type="button" id="userBtn" class="icon-btn" title="حسابي" aria-label="حسابي">
+          <i class="fa-regular fa-user"></i>
+        </button>
+
+        <!-- Cart Button -->
+        <button type="button" id="openCartBtn" class="icon-btn cart-trigger-btn" title="سلة التسوق" aria-label="سلة التسوق">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge-count cart-badge-count" style="display:none;">0</span>
+        </button>
+
+        <!-- Mobile Toggle -->
+        <button type="button" id="hamburgerBtn" class="icon-btn hamburger-btn" aria-label="فتح القائمة">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= Hero Section ================= -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <i class="fa-solid fa-sparkles"></i> تشكيلة خريف وشتاء 2026 الحصرية
+        </div>
+        <h1 class="hero-title">
+          فخامة الحضور، وبراعة <br /><span class="highlight">التفصيل الإيطالي</span>
+        </h1>
+        <p class="hero-desc">
+          صُممت قطعنا بعناية فائقة لتمنحك إطلالة مهيبة تجمع بين أصالة الصوف الإنجليزي ونعومة القطن المصري بنسبة 100%. أزياء تصنع الفارق في كل اجتماع ومناسبة.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">
+            <i class="fa-solid fa-bag-shopping"></i> تسوق التشكيلة الجديدة
+          </a>
+          <button type="button" class="btn btn-secondary" data-jump-cat="suits">
+            <i class="fa-solid fa-user-tie"></i> استكشف البدلات الملكية
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-img-card">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1000&q=80" alt="بدلات رجالية فاخرة" loading="eager" />
+        </div>
+        <div class="hero-floating-card">
+          <div class="floating-icon">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="floating-text">
+            <h4>ضمان جودة الأقمشة 100%</h4>
+            <p>صوف ميرينو طبيعي وتفصيل يدوي متقن</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Features Strip ================= -->
+  <div class="features-strip">
+    <div class="features-grid">
+      <div class="feature-box">
+        <div class="feature-icon-circle">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <div class="feature-content">
+          <h4>شحن سريع ومجاني</h4>
+          <p>توصيل آمن لباب منزلك في الأردن خلال 24 - 48 ساعة</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-circle">
+          <i class="fa-solid fa-credit-card"></i>
+        </div>
+        <div class="feature-content">
+          <h4>دفع مرن وآمن</h4>
+          <p>فيزا، ماستركارد، أبل باي أو الدفع عند الاستلام</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-circle">
+          <i class="fa-solid fa-arrow-rotate-left"></i>
+        </div>
+        <div class="feature-content">
+          <h4>استبدال واسترجاع سهل</h4>
+          <p>إرجاع مجاني وسلس خلال 14 يوماً من الاستلام</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-circle">
+          <i class="fa-solid fa-scissors"></i>
+        </div>
+        <div class="feature-content">
+          <h4>قصّات قياسية وتفصيل</h4>
+          <p>مقاسات دقيقة مطابقة لأرقى المعايير العالمية</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Categories Showcase ================= -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-subtitle">الفئات والتصنيفات</div>
+      <h2 class="section-title">تسوق حسب فئة الأزياء</h2>
+      <p class="section-desc">اختر من بين مجموعاتنا المختارة بعناية لأناقة متكاملة من الرأس حتى أخمص القدمين.</p>
+    </div>
+
+    <div class="categories-grid">
+      <!-- 1. Suits -->
+      <div class="category-card" data-jump-cat="suits">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80" alt="بدلات رسمية" loading="lazy" />
+        <div class="category-overlay">
+          <h3>بدلات رسمية وتوكسيدو</h3>
+          <p>قصّات إيطالية للمناسبات والاجتماعات الرفيعة</p>
+        </div>
+      </div>
+
+      <!-- 2. Shirts -->
+      <div class="category-card" data-jump-cat="shirts">
+        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80" alt="قمصان فاخرة" loading="lazy" />
+        <div class="category-overlay">
+          <h3>قمصان كلاسيكية وكاجوال</h3>
+          <p>منسوجة من القطن المصري بنسبة 100% المقاوم للتجعد</p>
+        </div>
+      </div>
+
+      <!-- 3. Pants -->
+      <div class="category-card" data-jump-cat="pants">
+        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80" alt="بناطيل رجالية" loading="lazy" />
+        <div class="category-overlay">
+          <h3>بناطيل شينو ورسمية</h3>
+          <p>أقمشة صوف وقطن متينة بحزام تعديل جانبي أنيق</p>
+        </div>
+      </div>
+
+      <!-- 4. Accessories -->
+      <div class="category-card" data-jump-cat="accessories">
+        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80" alt="إكسسوارات رجالية" loading="lazy" />
+        <div class="category-overlay">
+          <h3>إكسسوارات وساعات فاخرة</h3>
+          <p>تفاصيل تصنع الفارق وتكمل هيبة مظهرك</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Featured & Best Sellers Section ================= -->
+  <section class="section featured-section-wrap">
+    <div class="section-header">
+      <div class="section-subtitle">المختارات الفاخرة</div>
+      <h2 class="section-title">الأكثر طلباً وتفضيلاً</h2>
+      <p class="section-desc">قطع نالت ثقة عملائنا وحققت أعلى التقييمات لجودتها ودقة تفصيلها.</p>
+    </div>
+
+    <!-- Featured Products Container -->
+    <div id="homeFeaturedProducts" class="products-grid">
+      <!-- Populated Dynamically via app.js -->
+    </div>
+  </section>
+
+  <!-- ================= Promotional Banner ================= -->
+  <section class="section" style="padding-top:20px; padding-bottom:20px;">
+    <div class="promo-banner">
+      <div class="promo-content">
+        <div style="color:#fbbf24; font-weight:800; font-size:0.9rem; margin-bottom:8px;">عرض حصري لفترة محدودة</div>
+        <h2>وفر 20% على إجمالي طلبك اليوم</h2>
+        <p>استمتع بتجربة تسوق راقية واحصل على خصم فوري 20% عند استخدام رمز الكوبون داخل السلة أو أثناء إتمام الطلب.</p>
+
+        <div class="promo-code-box">
+          <span>كود الخصم:</span>
+          <span class="code">ELEGANCE20</span>
+          <button type="button" id="copyPromoBannerBtn" class="btn btn-primary" style="padding:5px 14px; font-size:0.82rem;">
+            نسخ وتطبيق
+          </button>
+        </div>
+
+        <div>
+          <a href="#catalog" class="btn btn-primary">
+            <i class="fa-solid fa-arrow-left"></i> تسوق الآن واستفد من العرض
+          </a>
+        </div>
+      </div>
+
+      <div style="text-align:center;">
+        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=700&q=80" alt="عرض خاص" style="max-width:100%; height:320px; object-fit:cover; border-radius:12px; box-shadow:0 15px 35px rgba(0,0,0,0.4);" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Full Catalog Section ================= -->
+  <section id="catalog" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">كتالوج المتجر</div>
+      <h2 class="section-title">تصفح كافة القطع والتشكيلات</h2>
+      <p class="section-desc">استخدم الفلاتر الذكية لتحديد الفئة، المقاس، ونطاق السعر المطلوب بكل سهولة.</p>
+    </div>
+
+    <!-- Catalog Tabs Quick Switch -->
+    <div class="catalog-tabs">
+      <button type="button" class="tab-btn catalog-tab-btn active" data-cat="all">كافة التشكيلات</button>
+      <button type="button" class="tab-btn catalog-tab-btn" data-cat="suits">بدلات رسمية</button>
+      <button type="button" class="tab-btn catalog-tab-btn" data-cat="shirts">قمصان فاخرة</button>
+      <button type="button" class="tab-btn catalog-tab-btn" data-cat="pants">بناطيل رجالية</button>
+      <button type="button" class="tab-btn catalog-tab-btn" data-cat="accessories">إكسسوارات وساعات</button>
+    </div>
+
+    <div class="catalog-layout">
+      <!-- Mobile Filter Backdrop -->
+      <div id="catalogSidebarBackdrop" class="mobile-filter-backdrop"></div>
+
+      <!-- Sidebar Filters -->
+      <aside id="catalogSidebar" class="catalog-sidebar">
+        <div class="mobile-sidebar-header">
+          <strong><i class="fa-solid fa-sliders" style="color:var(--accent);"></i> تصفية المنتجات</strong>
+          <button type="button" id="closeCatalogFilterBtn" class="close-drawer-btn" aria-label="إغلاق الفلاتر">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="filter-block">
+          <div class="filter-title">
+            <span>الفئات</span>
+            <i class="fa-solid fa-layer-group" style="color:var(--accent);"></i>
+          </div>
+          <ul class="filter-list">
+            <li class="filter-item active" data-cat="all">
+              <span>كافة المنتجات</span>
+              <i class="fa-solid fa-chevron-left" style="font-size:0.75rem;"></i>
+            </li>
+            <li class="filter-item" data-cat="suits">
+              <span>بدلات رسمية</span>
+              <i class="fa-solid fa-chevron-left" style="font-size:0.75rem;"></i>
+            </li>
+            <li class="filter-item" data-cat="shirts">
+              <span>قمصان فاخرة</span>
+              <i class="fa-solid fa-chevron-left" style="font-size:0.75rem;"></i>
+            </li>
+            <li class="filter-item" data-cat="pants">
+              <span>بناطيل رجالية</span>
+              <i class="fa-solid fa-chevron-left" style="font-size:0.75rem;"></i>
+            </li>
+            <li class="filter-item" data-cat="accessories">
+              <span>إكسسوارات وساعات</span>
+              <i class="fa-solid fa-chevron-left" style="font-size:0.75rem;"></i>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Size Filter -->
+        <div class="filter-block">
+          <div class="filter-title">
+            <span>تصفية بالمقاس</span>
+            <i class="fa-solid fa-ruler-combined" style="color:var(--accent);"></i>
+          </div>
+          <div class="size-chips">
+            <button type="button" class="size-chip filter-size-chip" data-size="S">S</button>
+            <button type="button" class="size-chip filter-size-chip" data-size="M">M</button>
+            <button type="button" class="size-chip filter-size-chip" data-size="L">L</button>
+            <button type="button" class="size-chip filter-size-chip" data-size="XL">XL</button>
+            <button type="button" class="size-chip filter-size-chip" data-size="XXL">XXL</button>
+          </div>
+        </div>
+
+        <!-- Price Range Filter -->
+        <div class="filter-block">
+          <div class="filter-title">
+            <span>نطاق السعر</span>
+            <i class="fa-solid fa-tag" style="color:var(--accent);"></i>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700; color:var(--text-muted); margin-bottom:10px;">
+            <span>15 د.أ</span>
+            <span id="priceRangeVal" style="color:var(--accent);">حتى 350 د.أ</span>
+          </div>
+          <input type="range" id="priceRangeSlider" min="15" max="350" step="5" value="350" style="width:100%; accent-color:var(--accent); cursor:pointer;" />
+        </div>
+
+        <button type="button" id="resetFiltersBtn" class="btn btn-outline-dark" style="width:100%; margin-top:10px;">
+          <i class="fa-solid fa-rotate-right"></i> إعادة ضبط الفلاتر
+        </button>
+
+        <button type="button" id="applyMobileFiltersBtn" class="btn btn-primary mobile-apply-filters-btn">
+          عرض النتائج
+        </button>
+      </aside>
+
+      <!-- Main Catalog Content -->
+      <main class="catalog-main">
+        <!-- Toolbar -->
+        <div class="catalog-toolbar">
+          <!-- Search Box -->
+          <div class="catalog-search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearchInput" placeholder="ابحث باسم القطعة، الخامة، أو اللون..." />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" title="مسح البحث" style="display:none;">
+              <i class="fa-solid fa-circle-xmark"></i>
+            </button>
+          </div>
+
+          <!-- Counter, Mobile Filter & Sort -->
+          <div class="toolbar-right-controls">
+            <button type="button" id="mobileFilterToggleBtn" class="btn btn-outline-dark mobile-filter-btn">
+              <i class="fa-solid fa-sliders"></i> تصفية
+            </button>
+
+            <span id="catalogResultsCount" class="results-count-pill">عرض 12 منتج</span>
+
+            <div class="sort-control-wrap">
+              <label for="catalogSortSelect" style="font-size:0.85rem; font-weight:700; color:var(--text-muted);">الترتيب:</label>
+              <select id="catalogSortSelect" class="sort-select">
+                <option value="popular">الأكثر طلباً وتقييماً</option>
+                <option value="price_asc">السعر: من الأقل للأعلى</option>
+                <option value="price_desc">السعر: من الأعلى للأقل</option>
+                <option value="newest">الأحدث وصولاً</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="catalogProductsGrid" class="products-grid">
+          <!-- Populated Dynamically via app.js -->
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <div class="brand-logo" style="margin-bottom:16px;">
+          <div class="brand-icon">
+            <i class="fa-solid fa-crown"></i>
+          </div>
+          <div class="brand-name" style="color:#fff;">
+            <span>ELEGANCE</span>
+            <span class="sub">خياطة وأزياء رجالية فاخرة</span>
+          </div>
+        </div>
+        <p style="font-size:0.9rem; line-height:1.8; max-width:340px;">
+          وجهتك الأولى للأزياء الرجالية الراقية في الأردن. نجمع بين الفخامة الإيطالية وجودة الخامات الطبيعية لنمنحك إطلالة تليق بك.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>تسوق بسرعة</h4>
+        <ul class="footer-links">
+          <li><a href="#catalog" data-jump-cat="suits">بدلات رسمية وتوكسيدو</a></li>
+          <li><a href="#catalog" data-jump-cat="shirts">قمصان قطن مصري</a></li>
+          <li><a href="#catalog" data-jump-cat="pants">بناطيل تشينو ورسمية</a></li>
+          <li><a href="#catalog" data-jump-cat="accessories">ساعات وإكسسوارات</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>خدمة العملاء</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="event.preventDefault(); window.app?.openModal('sizeGuideModal');">دليل المقاسات المعتمد</a></li>
+          <li><a href="#" onclick="event.preventDefault(); window.app?.openCartDrawer();">تتبع سلة المشتريات</a></li>
+          <li><a href="tel:+962797260229" dir="ltr">+962 7 9726 0229</a></li>
+          <li><span>عمّان، عبدون - المملكة الأردنية الهاشمية</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>مزايا التسوق معنا</h4>
+        <ul class="footer-links">
+          <li><i class="fa-solid fa-truck-fast" style="color:var(--accent); margin-left:6px;"></i> شحن مجاني فوق 50 د.أ</li>
+          <li><i class="fa-solid fa-rotate-left" style="color:var(--accent); margin-left:6px;"></i> استبدال مجاني خلال 14 يوماً</li>
+          <li><i class="fa-solid fa-shield-halved" style="color:var(--accent); margin-left:6px;"></i> ضمان أصالة الأقمشة 100%</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 متجر إليجانس للأزياء الرجالية الفاخرة (ELEGANCE) — جميع الحقوق محفوظة.</div>
+      <div class="payment-icons-strip" title="طرق الدفع المعتمدة">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-apple-pay"></i>
+        <i class="fa-solid fa-money-bill-wave"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= Shein-Style Slide-out Cart Drawer ================= -->
+  <div id="cartDrawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="سلة المشتريات">
+    <!-- Drawer Header -->
+    <div class="drawer-header">
+      <h3>
+        <i class="fa-solid fa-bag-shopping" style="color:var(--accent);"></i>
+        <span>حقيبة التسوق</span>
+        <span id="drawerHeaderCount" class="drawer-header-pill">0</span>
+      </h3>
+      <button type="button" id="closeCartDrawerBtn" class="close-drawer-btn" aria-label="إغلاق السلة">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress Bar (Sticky Top) -->
+    <div id="freeShippingProgressWrap" class="shipping-progress-banner">
+      <div class="shipping-progress-top">
+        <span id="shippingProgressIcon" class="shipping-truck-badge">
+          <i class="fa-solid fa-truck-fast"></i>
+        </span>
+        <p id="shippingProgressMessage" class="shipping-progress-text">
+          أضف منتجات بقيمة <strong>50.00 د.أ</strong> للحصول على <strong>شحن مجاني</strong>!
+        </p>
+      </div>
+      <div class="shipping-progress-track">
+        <div id="shippingProgressFill" class="shipping-progress-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Shein-Style Bulk Selection & Delete Toolbar -->
+    <div id="cartBulkToolbar" class="cart-bulk-toolbar" style="display:none;">
+      <label class="shein-checkbox-label">
+        <input type="checkbox" id="cartSelectAllCheckbox" class="shein-checkbox-input" />
+        <span class="shein-checkbox-custom"><i class="fa-solid fa-check"></i></span>
+        <span class="select-all-text">تحديد الكل (<span id="selectedItemsRatio">0/0</span>)</span>
+      </label>
+
+      <button type="button" id="deleteSelectedCartBtn" class="bulk-delete-btn" disabled>
+        <i class="fa-regular fa-trash-can"></i>
+        <span>حذف المحدد</span>
+      </button>
+    </div>
+
+    <!-- Items List -->
+    <div id="drawerCartItems" class="drawer-body">
+      <!-- Items dynamically populated by app.js -->
+    </div>
+
+    <!-- Footer Summary -->
+    <div id="drawerFooter" class="drawer-footer">
+      <!-- Promo Code Box in Drawer -->
+      <div class="drawer-coupon-section">
+        <div class="drawer-coupon-row">
+          <input type="text" id="couponCodeInput" placeholder="أدخل كود الخصم (مثال: ELEGANCE20)" />
+          <button type="button" id="applyCouponBtn" class="btn-apply-coupon">تطبيق</button>
+        </div>
+        <div id="couponQuickHint" class="coupon-quick-hint">
+          <span>كوبون مقترح:</span>
+          <button type="button" id="quickApplyEleganceBtn" class="coupon-chip-btn">
+            <i class="fa-solid fa-tag"></i> ELEGANCE20 (-20%)
+          </button>
+        </div>
+        <div id="activeCouponPill" class="active-coupon-pill" style="display:none;">
+          <span><i class="fa-solid fa-circle-check"></i> تم تفعيل كود <strong id="activeCouponName"></strong></span>
+          <button type="button" id="removeCouponBtn" class="remove-coupon-btn" title="إزالة الكوبون">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer-summary-rows">
+        <div class="summary-line">
+          <span>المجموع الفرعي (<span id="summarySelectedQty">0</span> قطع محددة):</span>
+          <span id="drawerSubtotal">0.00 د.أ</span>
+        </div>
+
+        <div id="drawerSavingsRow" class="summary-line savings-line" style="display:none;">
+          <span>توفير الخصومات الفورية:</span>
+          <span id="drawerSavings">-0.00 د.أ</span>
+        </div>
+
+        <div id="drawerDiscountRow" class="summary-line discount-line" style="display:none;">
+          <span>خصم الكوبون:</span>
+          <span id="drawerDiscount">-0.00 د.أ</span>
+        </div>
+
+        <div class="summary-line">
+          <span>رسوم الشحن:</span>
+          <span id="drawerShipping">0.00 د.أ</span>
+        </div>
+
+        <div class="summary-line total">
+          <span>الإجمالي المحدد:</span>
+          <span id="drawerTotal" class="total-amount-accent">0.00 د.أ</span>
+        </div>
+      </div>
+
+      <button type="button" id="checkoutBtnFromDrawer" class="btn btn-primary drawer-checkout-btn">
+        <i class="fa-solid fa-lock"></i>
+        <span id="checkoutBtnLabel">إتمام الطلب (0)</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ================= Quick View Modal ================= -->
+  <div id="quickViewModal" class="modal-overlay">
+    <div class="modal-window">
+      <button type="button" class="close-modal-btn" onclick="window.app?.closeModal('quickViewModal')" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="quickViewContent">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Wishlist Modal ================= -->
+  <div id="wishlistModal" class="modal-overlay">
+    <div class="modal-window" style="max-width:680px; padding:28px;">
+      <button type="button" class="close-modal-btn" onclick="window.app?.closeModal('wishlistModal')" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div style="margin-bottom:20px;">
+        <h2 style="font-size:1.45rem; font-weight:900; color:var(--primary); display:flex; align-items:center; gap:10px;">
+          <i class="fa-solid fa-heart" style="color:var(--danger);"></i> قائمة المفضلة
+        </h2>
+        <p style="color:var(--text-muted); font-size:0.88rem;">القطع التي حفظتها للعودة إليها وإضافتها إلى سلتك لاحقاً</p>
+      </div>
+      <div id="wishlistContent">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Size Guide Modal ================= -->
+  <div id="sizeGuideModal" class="modal-overlay">
+    <div class="modal-window" style="max-width:700px; padding:32px;">
+      <button type="button" class="close-modal-btn" onclick="window.app?.closeModal('sizeGuideModal')" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div style="text-align:center; margin-bottom:24px;">
+        <h2 style="font-size:1.55rem; font-weight:800; color:#0f172a;">دليل المقاسات المعتمد للأزياء الرجالية</h2>
+        <p style="color:#64748b; font-size:0.9rem;">القياسات بالسنتيمتر (cm) لأخذ أدق مقاس يناسب قوامك</p>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; text-align:center; font-size:0.9rem; min-width:480px;">
+          <thead>
+            <tr style="background:#0f172a; color:#fff;">
+              <th style="padding:12px;">المقاس</th>
+              <th style="padding:12px;">محيط الصدر</th>
+              <th style="padding:12px;">محيط الخصر</th>
+              <th style="padding:12px;">عرض الكتفين</th>
+              <th style="padding:12px;">طول الكم</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
+              <td style="padding:12px; font-weight:700;">48 (S)</td>
+              <td style="padding:12px;">96 - 100 سم</td>
+              <td style="padding:12px;">82 - 86 سم</td>
+              <td style="padding:12px;">44 سم</td>
+              <td style="padding:12px;">63 سم</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:12px; font-weight:700;">50 (M)</td>
+              <td style="padding:12px;">100 - 104 سم</td>
+              <td style="padding:12px;">86 - 90 سم</td>
+              <td style="padding:12px;">46 سم</td>
+              <td style="padding:12px;">64 سم</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
+              <td style="padding:12px; font-weight:700;">52 (L)</td>
+              <td style="padding:12px;">104 - 108 سم</td>
+              <td style="padding:12px;">90 - 94 سم</td>
+              <td style="padding:12px;">48 سم</td>
+              <td style="padding:12px;">65 سم</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:12px; font-weight:700;">54 (XL)</td>
+              <td style="padding:12px;">108 - 114 سم</td>
+              <td style="padding:12px;">94 - 100 سم</td>
+              <td style="padding:12px;">50 سم</td>
+              <td style="padding:12px;">66 سم</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;">
+              <td style="padding:12px; font-weight:700;">56 (XXL)</td>
+              <td style="padding:12px;">114 - 120 سم</td>
+              <td style="padding:12px;">100 - 106 سم</td>
+              <td style="padding:12px;">52 سم</td>
+              <td style="padding:12px;">67 سم</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:24px; text-align:center;">
+        <button type="button" class="btn btn-primary" onclick="window.app?.closeModal('sizeGuideModal')">
+          فهمت، العودة لاختيار المقاس
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Multi-step Checkout Modal ================= -->
+  <div id="checkoutModal" class="modal-overlay">
+    <div class="modal-window checkout-window">
+      <button type="button" class="close-modal-btn" onclick="window.app?.closeModal('checkoutModal')" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="checkoutContentArea">
+        <div class="checkout-header">
+          <h2>إتمام الشراء والدفع الآمن</h2>
+          <p style="color:#64748b; font-size:0.92rem;">أكمل الخطوات التالية لتأكيد طلبك وتوصيله إليك في الأردن</p>
+        </div>
+
+        <!-- Selected Items Live Summary inside Checkout -->
+        <div id="checkoutSelectedSummary" class="checkout-order-preview">
+          <!-- Populated dynamically when opening checkout -->
+        </div>
+
+        <!-- Checkout Steps Indicator -->
+        <div class="checkout-steps">
+          <div id="stepIndicator1" class="checkout-step active">
+            <span class="step-circle">1</span>
+            <span>بيانات الشحن</span>
+          </div>
+          <div style="color:#cbd5e1;"><i class="fa-solid fa-chevron-left"></i></div>
+          <div id="stepIndicator2" class="checkout-step">
+            <span class="step-circle">2</span>
+            <span>طريقة الدفع</span>
+          </div>
+        </div>
+
+        <!-- Step 1: Customer Details & Shipping Address -->
+        <div id="stepContent1" class="checkout-step-content">
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>الاسم الكامل <span style="color:#ef4444;">*</span></label>
+              <input type="text" id="custFullName" class="form-control" placeholder="مثال: زيد أبو محفوظ" value="زيد أبو محفوظ" required />
+            </div>
+
+            <div class="form-group">
+              <label>البريد الإلكتروني <span style="color:#ef4444;">*</span></label>
+              <input type="email" id="custEmail" class="form-control" placeholder="zaid@example.com" value="zaid@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label>رقم الهاتف <span style="color:#ef4444;">*</span></label>
+              <input type="tel" id="custPhone" class="form-control" placeholder="07XXXXXXXX أو +9627XXXXXXXX" value="0790000000" required />
+            </div>
+
+            <div class="form-group">
+              <label>المحافظة / المدينة <span style="color:#ef4444;">*</span></label>
+              <select id="custCity" class="form-control">
+                <option value="عمّان" selected>عمّان</option>
+                <option value="إربد">إربد</option>
+                <option value="الزرقاء">الزرقاء</option>
+                <option value="عجلون">عجلون</option>
+                <option value="البلقاء">البلقاء</option>
+                <option value="المفرق">المفرق</option>
+                <option value="جرش">جرش</option>
+                <option value="مادبا">مادبا</option>
+                <option value="الكرك">الكرك</option>
+                <option value="الطفيلة">الطفيلة</option>
+                <option value="معان">معان</option>
+                <option value="العقبة">العقبة</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>الرمز البريدي</label>
+              <input type="text" id="custPostalCode" class="form-control" placeholder="11180" value="11180" />
+            </div>
+
+            <div class="form-group full">
+              <label>العنوان التفصيلي (المنطقة، الشارع، رقم المبنى) <span style="color:#ef4444;">*</span></label>
+              <input type="text" id="custAddress" class="form-control" placeholder="عبدون، شارع الأمير هاشم، مبنى رقم 14" value="عبدون، شارع الأمير هاشم" required />
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:flex-end; margin-top:24px;">
+            <button type="button" class="btn btn-primary" onclick="window.checkoutManager?.goToStep?.(2)">
+              المتابعة لاختيار طريقة الدفع <i class="fa-solid fa-arrow-left"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Payment Integration (Stripe Simulated / Credit Card / COD) -->
+        <div id="stepContent2" class="checkout-step-content" style="display:none;">
+          <div class="payment-methods-grid">
+            <div class="payment-method-card selected" data-method="credit_card">
+              <div class="payment-method-icon"><i class="fa-solid fa-credit-card"></i></div>
+              <div>
+                <strong style="display:block; font-size:0.95rem;">بطاقة ائتمانية / مدى</strong>
+                <span style="font-size:0.8rem; color:#64748b;">دفع مشفر وآمن عبر Stripe</span>
+              </div>
+            </div>
+
+            <div class="payment-method-card" data-method="cash_on_delivery">
+              <div class="payment-method-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+              <div>
+                <strong style="display:block; font-size:0.95rem;">الدفع عند الاستلام</strong>
+                <span style="font-size:0.8rem; color:#64748b;">ادفع نقداً لمندوب التوصيل</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="creditCardInputsSection">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+              <span style="font-size:0.88rem; font-weight:700; color:#64748b;">معاينة البطاقة التفاعلية:</span>
+              <button type="button" id="autofillDemoCardBtn" class="btn btn-secondary" style="background:#fef3c7; color:#92400e; border:1px solid #fde68a; padding:6px 12px; font-size:0.8rem;">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> تعبئة بيانات تجريبية فورية
+              </button>
+            </div>
+
+            <div class="interactive-card-box">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <div class="card-chip"></div>
+                <div style="font-size:1.1rem; font-weight:900; letter-spacing:1px; color:#fbbf24;">VISA / MASTERCARD</div>
+              </div>
+              <div id="cardNumDisplay" class="card-number-display">•••• •••• •••• ••••</div>
+              <div class="card-bottom-row">
+                <div>
+                  <div style="font-size:0.7rem; color:#94a3b8;">حامل البطاقة</div>
+                  <div id="cardHolderDisplay" class="card-holder-name">اسم العميل</div>
+                </div>
+                <div>
+                  <div style="font-size:0.7rem; color:#94a3b8;">ينتهي في</div>
+                  <div id="cardExpiryDisplay" class="card-expiry-display">MM/YY</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group full">
+                <label>رقم البطاقة (16 رقماً) <span style="color:#ef4444;">*</span></label>
+                <input type="text" id="cardNumberInput" class="form-control" placeholder="4242 4242 4242 4242" maxlength="19" />
+              </div>
+
+              <div class="form-group full">
+                <label>الاسم كما يظهر على البطاقة <span style="color:#ef4444;">*</span></label>
+                <input type="text" id="cardHolderInput" class="form-control" placeholder="ZAID ABU MAHFOUZ" />
+              </div>
+
+              <div class="form-group">
+                <label>تاريخ الانتهاء <span style="color:#ef4444;">*</span></label>
+                <input type="text" id="cardExpiryInput" class="form-control" placeholder="12/28" maxlength="5" />
+              </div>
+
+              <div class="form-group">
+                <label>رمز الأمان CVC/CVV <span style="color:#ef4444;">*</span></label>
+                <input type="password" id="cardCvvInput" class="form-control" placeholder="888" maxlength="4" />
+              </div>
+            </div>
+          </div>
+
+          <div id="codNoticeSection" style="display:none; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:10px; padding:20px; margin-bottom:20px; text-align:center;">
+            <i class="fa-solid fa-hand-holding-dollar" style="font-size:2rem; color:#16a34a; margin-bottom:8px;"></i>
+            <h4 style="color:#166534; font-weight:800; font-size:1.1rem; margin-bottom:6px;">تم اختيار الدفع عند الاستلام</h4>
+            <p style="color:#15803d; font-size:0.9rem;">سيتم تحصيل المبلغ بالدينار الأردني عند استلام الشحنة من مندوب التوصيل.</p>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:24px; flex-wrap:wrap; gap:12px;">
+            <button type="button" class="btn btn-secondary" style="background:#f1f5f9; color:#0f172a;" onclick="window.checkoutManager?.goToStep?.(1)">
+              <i class="fa-solid fa-arrow-right"></i> رجوع لبيانات الشحن
+            </button>
+            <button type="button" id="placeOrderBtn" class="btn btn-primary" style="height:48px; padding:0 28px;">
+              <i class="fa-solid fa-shield-check"></i> تأكيد الطلب والدفع الآن
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="checkoutSuccessArea" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ================= Authentication Modal (Login / Register) ================= -->
+  <div id="authModal" class="modal-overlay">
+    <div class="modal-window" style="max-width:480px; padding:32px;">
+      <button type="button" class="close-modal-btn" onclick="window.app?.closeModal('authModal')" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div style="text-align:center; margin-bottom:20px;">
+        <div class="brand-icon" style="margin:0 auto 12px auto;">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <h2 style="font-size:1.5rem; font-weight:900; color:#0f172a;">حساب العملاء</h2>
+        <p style="color:#64748b; font-size:0.88rem;">سجل الدخول لمتابعة طلباتك أو إنشاء حساب جديد</p>
+      </div>
+
+      <div id="loggedInProfileBox" style="display:none; background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:20px; text-align:center; margin-bottom:12px;">
+        <i class="fa-solid fa-circle-user" style="font-size:2.6rem; color:var(--accent); margin-bottom:10px;"></i>
+        <h3 id="profileUserName" style="font-weight:800; color:var(--primary); margin-bottom:4px;"></h3>
+        <p id="profileUserEmail" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:16px;"></p>
+        <button type="button" id="logoutBtn" class="btn btn-outline-dark" style="width:100%;">
+          <i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج
+        </button>
+      </div>
+
+      <div id="authFormsWrapper">
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:12px; margin-bottom:18px; text-align:center;">
+          <span style="font-size:0.8rem; font-weight:700; color:#64748b; display:block; margin-bottom:8px;">تجربة سريعة بنقرة واحدة:</span>
+          <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+            <button type="button" id="demoAdminLoginBtn" class="btn btn-secondary" style="background:#e2e8f0; color:#0f172a; padding:6px 14px; font-size:0.8rem;">
+              دخول كمسؤول
+            </button>
+            <button type="button" id="demoCustomerLoginBtn" class="btn btn-secondary" style="background:#e2e8f0; color:#0f172a; padding:6px 14px; font-size:0.8rem;">
+              دخول كعميل
+            </button>
+          </div>
+        </div>
+
+        <div style="display:flex; border-bottom:1px solid #e2e8f0; margin-bottom:20px;">
+          <button type="button" id="authTabLogin" style="flex:1; padding:10px; background:none; border:none; border-bottom:2px solid var(--accent); font-weight:800; font-family:inherit; cursor:pointer;" onclick="document.getElementById('loginForm').style.display='block'; document.getElementById('registerForm').style.display='none'; this.style.borderBottom='2px solid var(--accent)'; document.getElementById('authTabReg').style.borderBottom='none';">
+            تسجيل الدخول
+          </button>
+          <button type="button" id="authTabReg" style="flex:1; padding:10px; background:none; border:none; font-weight:700; color:#64748b; font-family:inherit; cursor:pointer;" onclick="document.getElementById('loginForm').style.display='none'; document.getElementById('registerForm').style.display='block'; this.style.borderBottom='2px solid var(--accent)'; document.getElementById('authTabLogin').style.borderBottom='none';">
+            حساب جديد
+          </button>
+        </div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" id="loginEmail" class="form-control" placeholder="name@example.com" value="customer@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>كلمة المرور</label>
+            <input type="password" id="loginPass" class="form-control" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; height:46px; margin-top:10px;">
+            تسجيل الدخول
+          </button>
+        </form>
+
+        <form id="registerForm" style="display:none;">
+          <div class="form-group">
+            <label>الاسم الكامل</label>
+            <input type="text" id="regName" class="form-control" placeholder="الاسم الكامل" required />
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" id="regEmail" class="form-control" placeholder="name@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>كلمة المرور</label>
+            <input type="password" id="regPass" class="form-control" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; height:46px; margin-top:10px;">
+            إنشاء حساب
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Toast Notification Container ================= -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
