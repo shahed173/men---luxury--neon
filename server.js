@@ -7,8 +7,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const connectionString =
-  process.env.DATABASE_URL ||
-  "postgresql://neondb_owner:npg_vqEah7b3Ubtf@ep-dawn-tooth-bg3fuaof-pooler.c-9.eu-central-1.aws.neon.tech/neondb?sslmode=require";
+  process.env.DATABASE_URL || "PUT_YOUR_COPIED_URL_HERE";
 
 const pool = new Pool({
   connectionString,
