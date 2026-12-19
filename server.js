@@ -6,11 +6,12 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const connectionString =
-  "postgresql://neondb_owner:Npg_PRvjrYOb6n0G@ep-silent-bread-bhx4d33j-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require";
+  "postgresql://neondb_owner:npg_0dpvileK1wch@ep-silent-bread-bhx4d33j.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require";
 
 const pool = new Pool({
   connectionString,
-  ssl: { rejectUnauthorized: false }
+  ssl: { rejectUnauthorized: false },
+  connectionTimeoutMillis: 8000
 });
 
 app.use(express.json());
