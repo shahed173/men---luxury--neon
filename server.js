@@ -6,8 +6,12 @@ const { Pool } = require("pg");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+const connectionString =
+  process.env.DATABASE_URL ||
+  "postgresql://neondb_owner:npg_vqEah7b3Ubtf@ep-dawn-tooth-bg3fuaof-pooler.c-9.eu-central-1.aws.neon.tech/neondb?sslmode=require";
+
 const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
+  connectionString,
   ssl: { rejectUnauthorized: false }
 });
 
