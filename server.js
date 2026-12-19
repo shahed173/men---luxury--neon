@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 
 const connectionString =
   process.env.DATABASE_URL ||
-  "postgresql://neondb_owner:npg_u0twT76ikvPc@ep-silent-bread-bhx4d33j-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require";
+  "postgresql://neondb_owner:npg_PD7xeB0nbhXS@ep-silent-bread-bhx4d33j-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require";
 
 const pool = new Pool({
   connectionString,
