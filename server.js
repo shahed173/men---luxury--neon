@@ -19,7 +19,7 @@ app.get("/api/health", async (req, res) => {
     const result = await pool.query("SELECT NOW() AS now");
     res.json({ ok: true, dbTime: result.rows[0].now });
   } catch (err) {
-    res.status(500).json({ ok: false, error: err.message });
+    res.status(500).json({ ok: false, error: err.message || err.code || String(err) });
   }
 });
 
